@@ -2,13 +2,13 @@
 
   What it does
 
-  This project takes a real video clip with sound and shows how Digital Signal Processing removes noise from both the picture and the audio. I add noise on
+  This project takes a real video clip with sound and shows how Digital Signal Processing removes noise from both the picture and the audio. We add noise on
   purpose, then remove it, and measure how much better it got.
 
-  Why add noise myself?
+  Why add noise manually?
 
-  To prove the filter works, I need a clean reference to compare against. So the pipeline is: clean → add noise → remove noise → measure improvement. If I
-  just used an already-noisy clip, I couldn't prove anything with numbers.
+  To prove the filter works, we need a clean reference to compare against. So the pipeline is: clean → add noise → remove noise → measure improvement. If we
+  just used an already-noisy clip, we couldn't prove anything with numbers.
 
   The video part (color)
 
